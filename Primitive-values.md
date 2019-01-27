@@ -1,4 +1,4 @@
-# Prin
+# Primitive values
 
 Primitive                             | Example
 --------------------------------------|--------
