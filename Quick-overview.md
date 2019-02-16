@@ -3,9 +3,9 @@
 # Variables
 |                                         |                                  |
 |-----------------------------------------|----------------------------------|
-| `val x = 42`, `val x: Int = 42`         | Immutable value definition       |
-| `x = 42`, `x: Int = 42`                 | Short immutable value definition |
-| `var x = 42`, `var x: Int = 42`         | Variable definition              |
+| `val x = 42`, `val x: Int`              | Immutable value definition       |
+| `x = 42`, `x: Int`, `x: Int = 42`       | Short immutable value definition |
+| `var x = 42`, `var x: Int`              | Variable definition              |
 | `const x = 42`, `const x: Float64 = 42` | Constant value definition        |
 
 # Functions
