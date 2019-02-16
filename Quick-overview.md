@@ -22,3 +22,24 @@
 | `(1 to 5).map(_ * 2)`                 | With omitted input parameter `_`         |
 | `(1 to 5).reduceLeft(_ + _)`          | With 2 positional omitted parameters `_` |
 | `(1 to 5).map(x => x * x)`            | With single named input argument `x`     |
+
+# 'match' construction
+
+Simple comparison:
+```
+digitAsWord = x match
+    | 1 => "one"
+    | 2 => "two"
+    | 3 => "three"
+    # ...
+    | 9 => "nine"
+    | _ => raise ArgumentOutOfRangeError
+```
+
+Pattern-matching:
+```
+alert = notification match
+    | Email(email, title, _)     => f"Email from {email} with title: {title}"
+    | SMS(number, message)       => f"SMS from {number}! Message: {message}"
+    | VoiceRecording(name, link) => f"Voice Recording from {name}! Click to hear it: {link}"
+```
