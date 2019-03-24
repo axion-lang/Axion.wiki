@@ -4,7 +4,7 @@
 | Big int                    | `987654321L`   |
 | Unsigned 8-bit int         | `321_u8`       |
 | Complex (real=0, imag=15j) | `15j`          |
-| =4 bit float               | `42.0`, `6e10` |
+| 64 bit float               | `42.0`, `6e10` |
 | 32 bit float               | `8.22_f32`     |
 
 | String literal          | Example                                            |
