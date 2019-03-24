@@ -8,17 +8,17 @@
 | `x = 42`, `x: Int`, `x: Int = 42`       | Variable declaration                                           |
 
 # Functions
-| Function definition (without body)    |                                          |
-|:--------------------------------------|------------------------------------------|
-| `fn greet:`                           | No return value, no parameters           |
-| `fn greet (name: Str):`               | No return value                          |
-| `fn greet (name: Str, surname: Str):` | No return value, multiple parameters     |
-| `fn get-response => Str:`             | With return value, no parameters         |
-| `fn response (input: Str) => Str:`    | With return value and parameter          |
-| `fn makemap<T>(g: T, seq: List<T>):`  | Generic function                         |
-| **Lambda (anonymous) function**       |                                          |
-| `(arg1: Int, arg2: Int) =>`           | With multiple parameters                 |
-| `(1 to 5).map(x => x * x)`            | With single named input argument `x`     |
+| Function definition (without body)   |                                          |
+|:-------------------------------------|------------------------------------------|
+| `fn greet`                           | No return value, no parameters           |
+| `fn greet (name: Str)`               | No return value                          |
+| `fn greet (name: Str, surname: Str)` | No return value, multiple parameters     |
+| `fn get-response => Str`             | With return value, no parameters         |
+| `fn response (input: Str) => Str`    | With return value and parameter          |
+| `fn makemap<T>(g: T, seq: List<T>)`  | Generic function                         |
+| **Lambda (anonymous) function**      |                                          |
+| `(arg1: Int, arg2: Int) =>`          | With multiple parameters                 |
+| `(1 to 5).map(x => x * x)`           | With single named input argument `x`     |
 
 # 'match' construction
 
