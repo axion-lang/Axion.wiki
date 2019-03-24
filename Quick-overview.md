@@ -18,7 +18,7 @@
 | `fn makemap<T>(g: T, seq: List<T>)`  | Generic function                         |
 | **Lambda (anonymous) function**      |                                          |
 | `(arg1: Int, arg2: Int) =>`          | With multiple parameters                 |
-| `(1 to 5).map(x => x * x)`           | With single named input argument `x`     |
+| `cube = x => x ** 3`                 | With single named input argument `x`     |
 
 # 'match' construction
 
