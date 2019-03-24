@@ -14,16 +14,18 @@ class Human
     surname: String
     age: DateTime
 
-    fn init (self.name, self.surname, self.age): pass
+    fn init (self.name, self.surname, self.age) { }
 
-    fn greet: Console.write-line(f"Hello, {name} {surname}!")
+    fn greet
+        Console.print(f"Hello, {name} {surname}!")
 ```
 
 And, shortened:
 
 ```
 class Human (name: String, surname: String, age: DateTime)
-    fn greet: Console.write-line(f"Hello, {name} {surname}!")
+    fn greet
+        Console.print(f"Hello, {name} {surname}!")
 ```
 
 ### Inheritance:
@@ -34,8 +36,6 @@ class Student (course: Int, specialty: String) <= Human
     # because code declared inheritance from 'Human' class.
     pass
 ```
-
-**_TODO more concepts_**
 
 ## Object
 Single instance of it's own definition,
@@ -66,14 +66,16 @@ point2 = Point(1, 2)
 point3 = Point(2, 2)
 
 if point == point2
-    Console.write(f"{point} and {point2} are the same.")
+    Console.print(f"{point} and {point2} are the same.")
 else
-    Console.write(f"{point} and {point2} are different.")
+    Console.print(f"{point} and {point2} are different.")
+
 # Point(1,2) and Point(1,2) are the same.
 
 if point == point3
-    Console.write(f"{point} and {point3} are the same.")
+    Console.print(f"{point} and {point3} are the same.")
 else
-    Console.write(f"{point} and {point3} are different.")
+    Console.print(f"{point} and {point3} are different.")
+
 # Point(1,2) and Point(2,2) are different.
 ```
