@@ -20,6 +20,18 @@
 | `(arg1: Int, arg2: Int) =>`          | With multiple parameters                 |
 | `cube = x => x ** 3`                 | With single named input argument `x`     |
 
+
+# Loops
+
+```rb
+for x in [0..10]
+    Console.print(x)
+
+for i = 0; i < args.length; i++
+    Console.print(i)
+```
+
+
 # 'match' construction
 
 Simple comparison:
@@ -32,6 +44,7 @@ digitAsWord = x match
     | 9 => "nine"
     | _ => raise ArgumentOutOfRangeError
 ```
+
 
 Pattern-matching:
 ```
