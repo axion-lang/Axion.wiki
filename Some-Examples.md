@@ -2,7 +2,7 @@
 
 ### FizzBuzz
 
-```
+```boo
 # Target: C#
 fizz-buzz(1, 100)
 
@@ -20,7 +20,7 @@ fizz-buzz(1, 100)
 
 ### Bisection
 
-```coffeescript
+```boo
 # finds where the function becomes 0 in range using bolzano
 fn bisection (func: double -> double, start: double, end: double) -> double
     if func(start) == 0
@@ -50,11 +50,11 @@ fn f (x: double) -> double
 Console.write-line(bisection(f, 0, 10))
 ```
 
-### Christmas tree in console
+### Christmas tree
 Early version, doesn't use macros and other extensions.
 Next version 'll be shorter.
 
-```
+```boo
 # Target: C#
 h = 10
 x = 2
