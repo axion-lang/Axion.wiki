@@ -1,5 +1,3 @@
-# Some examples
-
 ### FizzBuzz
 
 ```boo
