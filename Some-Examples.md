@@ -12,7 +12,7 @@ fizz-buzz(1, 100)
         elif i % 5 == 0
             s = "Buzz"
         if s == ""
-            s = i.ToString()
+            s = i.to-string()
         Console.write-line(s)
 ```
 
@@ -31,7 +31,7 @@ fn bisection (func: double -> double, start: double, end: double) -> double
     else
         mid = start + (end - start) / 2
         # until we achieve precise equals to 10^-7
-        while Math.Abs(start - mid) > 10 ** -7
+        while Math.abs(start - mid) > 10 ** -7
             if func(mid) == 0
                 return mid
             elif func(mid) * func(start) < 0
@@ -61,74 +61,74 @@ y = 2
 decorations = "@*+0O"
 rnd = new Random()
 
-Console.WriteLine("".PadRight(y, `\n`))
+Console.write-line("".pad-right(y, `\n`))
 
 # Level 1:
 # Tree head - a star.
-treeSpaces = h
-Console.ForegroundColor = ConsoleColor.Red
-Console.WriteLine("".PadRight(x + treeSpaces, ` `) + "*")
-levelWidth = 1
-treeSpaces--
-lastWasDecor = false
+tree-spaces = h
+Console.foreground-color = ConsoleColor.red
+Console.write-line("".pad-right(x + tree-spaces, ` `) + "*")
+level-width = 1
+tree-spaces--
+last-was-decor = false
 
 # Levels 2 to n-1:
 # Tree layers
-while levelWidth < h
-    treeLevelHeight = 1 if levelWidth == 1 or levelWidth == h - 1 else 2
+while level-width < h
+    tree-level-height = 1 if level-width == 1 or level-width == h - 1 else 2
     k = 0
-    while k < treeLevelHeight
+    while k < tree-level-height
         # Leading whitespaces (X position + tree alignment)
-        Console.Write("".PadRight(x + treeSpaces, ` `))
+        Console.write("".pad-right(x + tree-spaces, ` `))
         # Left side /////
         r = 0
-        while r < levelWidth
-            if rnd.Next(5) == 0 and not lastWasDecor
-                Console.ForegroundColor = ConsoleColor.Cyan;
-                Console.Write(decorations[rnd.Next(decorations.Length)])
-                lastWasDecor = true
+        while r < level-width
+            if rnd.next(5) == 0 and not last-was-decor
+                Console.foreground-color = ConsoleColor.cyan;
+                Console.write(decorations[rnd.next(decorations.length)])
+                last-was-decor = true
             else
-                Console.ForegroundColor = ConsoleColor.DarkGreen;
-                Console.Write("/")
-                lastWasDecor = false
+                Console.foreground-color = ConsoleColor.dark-green;
+                Console.write("/")
+                last-was-decor = false
             r++
 
-        Console.ForegroundColor = ConsoleColor.DarkGreen;
+        Console.foreground-color = ConsoleColor.dark-green;
         # Thin stem
-        Console.Write("|")
+        Console.write("|")
         # Right side \\\\\
         r = 0
-        while r < levelWidth
-            if rnd.Next(5) == 0 and not lastWasDecor
-                Console.ForegroundColor = ConsoleColor.Cyan;
-                Console.Write(decorations[rnd.Next(decorations.Length)])
-                lastWasDecor = true
+        while r < level-width
+            if rnd.next(5) == 0 and not last-was-decor
+                Console.foreground-color = ConsoleColor.cyan;
+                Console.write(decorations[rnd.next(decorations.Length)])
+                last-was-decor = true
             else
-                Console.ForegroundColor = ConsoleColor.DarkGreen;
-                Console.Write("\\")
-                lastWasDecor = false
+                Console.foreground-color = ConsoleColor.dark-green;
+                Console.write("\\")
+                last-was-decor = false
             r++
 
-        Console.WriteLine()
+        Console.write-line()
         k++
 
-    levelWidth++
-    treeSpaces--
+    level-width++
+    tree-spaces--
 
-Console.ForegroundColor = ConsoleColor.DarkYellow;
+Console.foreground-color = ConsoleColor.dark-yellow;
 
 # Stem below the tree
-stemWidth: int = h / 3
-if stemWidth % 2 == 0
-    stemWidth++
+stem-width: int = h / 3
+if stem-width % 2 == 0
+    stem-width++
 
-stemHeight: int = 1 + h / 8
-stemSpaces: int = levelWidth - stemWidth / 2
+stem-height: int = 1 + h / 8
+stem-spaces: int = level-width - stem-width / 2
 
 l = 0
-while l < stemHeight
-    Console.Write("".PadRight(x + stemSpaces, ` `))
-    Console.Write("".PadRight(stemWidth, `|`))
-    Console.WriteLine()
+while l < stem-height
+    Console.write("".pad-right(x + stem-spaces, ` `))
+    Console.write("".pad-right(stem-width, `|`))
+    Console.write-line()
     l++
 ```
