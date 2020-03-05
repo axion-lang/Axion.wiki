@@ -2,7 +2,7 @@
 
 ### As you may notice, Axion has support for dash-case identifiers,<br>like `write-line`, etc.
 
-**_This is the preferred naming case for almost everything in the language,<br>due to it's good readability and typing simpleness._**
+**This is the preferred naming case for almost everything in the language,<br>due to it's good readability and typing simpleness.**
 
 `dash-case` names in Axion are treated just like `snake_case` ones, so `-` is a substitution for `_`.<br>
 However, it has some other naming handling functions, to enforce naming consistency:
