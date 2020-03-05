@@ -58,16 +58,16 @@ h = 10
 x = 2
 y = 2
 
-decorations = "@*+0O"
+decorations = '@*+0O'
 rnd = new Random()
 
-Console.write-line("".pad-right(y, `\n`))
+Console.write-line(''.pad-right(y, `\n`))
 
 # Level 1:
 # Tree head - a star.
 tree-spaces = h
 Console.foreground-color = ConsoleColor.red
-Console.write-line("".pad-right(x + tree-spaces, ` `) + "*")
+Console.write-line(''.pad-right(x + tree-spaces, ` `) + "*")
 level-width = 1
 tree-spaces--
 last-was-decor = false
@@ -79,7 +79,7 @@ while level-width < h
     k = 0
     while k < tree-level-height
         # Leading whitespaces (X position + tree alignment)
-        Console.write("".pad-right(x + tree-spaces, ` `))
+        Console.write(''.pad-right(x + tree-spaces, ` `))
         # Left side /////
         r = 0
         while r < level-width
@@ -89,23 +89,23 @@ while level-width < h
                 last-was-decor = true
             else
                 Console.foreground-color = ConsoleColor.dark-green;
-                Console.write("/")
+                Console.write('/')
                 last-was-decor = false
             r++
 
         Console.foreground-color = ConsoleColor.dark-green;
         # Thin stem
-        Console.write("|")
+        Console.write('|')
         # Right side \\\\\
         r = 0
         while r < level-width
             if rnd.next(5) == 0 and not last-was-decor
                 Console.foreground-color = ConsoleColor.cyan;
-                Console.write(decorations[rnd.next(decorations.Length)])
+                Console.write(decorations[rnd.next(decorations.length)])
                 last-was-decor = true
             else
                 Console.foreground-color = ConsoleColor.dark-green;
-                Console.write("\\")
+                Console.write('\\')
                 last-was-decor = false
             r++
 
@@ -127,8 +127,8 @@ stem-spaces: int = level-width - stem-width / 2
 
 l = 0
 while l < stem-height
-    Console.write("".pad-right(x + stem-spaces, ` `))
-    Console.write("".pad-right(stem-width, `|`))
+    Console.write(''.pad-right(x + stem-spaces, ` `))
+    Console.write(''.pad-right(stem-width, `|`))
     Console.write-line()
     l++
 ```
