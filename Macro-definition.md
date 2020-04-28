@@ -17,7 +17,7 @@ macro post-condition-loop ('do', scope: Scope, ('while' | 'until'), condition: I
 
 This is a definition for commonly known `do-while` (& `do-until`) statement.
 
-There are main parts of macro:
+The main parts of macro are:
 
 - Name (`post-condition-loop`, right after `macro` keyword).<br>
 This name can be used to directly import it from some module.
