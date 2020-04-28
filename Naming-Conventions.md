@@ -1,6 +1,6 @@
 ## DRAFT
 
-### As you may notice, Axion has support for dash-case identifiers,<br>like `write-line`, etc.
+As you may notice, Axion has support for dash-case identifiers,<br>like `write-line`, etc.
 
 **This is the preferred naming case for almost everything in the language,<br>due to it's good readability and typing simpleness.**
 
