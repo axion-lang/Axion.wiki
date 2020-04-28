@@ -15,3 +15,8 @@
 - [Quick overview](Quick-overview)
 - [Primitive values](Primitive-values)
 - [Objects](Objects)
+
+### Miscellaneous
+
+- [Naming Conventions](Naming-Conventions)
+- [Snippets](Snippets)
