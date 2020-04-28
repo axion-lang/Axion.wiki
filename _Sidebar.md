@@ -1,3 +1,11 @@
+### Introduction to language syntax
+
+**Expressions**
+- [Quick overview](Quick-overview)
+- [Primitive values](Primitive-values)
+- [Objects](Objects)
+
+
 ### Toolset architecture
 
 **Public compiler interface**
@@ -9,12 +17,6 @@
 - Syntax tree
 - Traversing
 
-### Introduction to language syntax
-
-**Expressions**
-- [Quick overview](Quick-overview)
-- [Primitive values](Primitive-values)
-- [Objects](Objects)
 
 ### Miscellaneous
 
