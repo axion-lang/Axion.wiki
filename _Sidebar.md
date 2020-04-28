@@ -1,4 +1,4 @@
-### Compiler architecture
+### Toolset architecture
 
 **Public compiler interface**
 - `Units & Modules` - TODO
