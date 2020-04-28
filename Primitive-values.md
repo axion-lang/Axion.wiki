@@ -30,7 +30,7 @@
 | Reference, Structural (deep) equality | `==`, `===`                                                      |
 | Lists                                 | `[1, 2, 3]`                                                      |
 | Arrays                                | `(1, 2, 3)`                                                      |
-| Indexers                              | `seq1[1]`, `seq2[1:5]`, `map1["key"]`                            |
+| Indexers                              | `seq1[1]`, `seq2[1..5]`, `map1["key"]`                           |
 | Comments                              | <code>### Multiline ###</code>, <code># One line </code>         |
 
 # Incomplete
