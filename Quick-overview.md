@@ -6,7 +6,8 @@
 | `x = 42`, `x: Int`, `x: Int = 42`       | Variable declaration                                           |
 
 ## Functions
-| Function definition (without body)   |                                          |
+(Function body can be omitted if it is not needed)
+| Function definition                  |                                          |
 |:-------------------------------------|------------------------------------------|
 | `fn greet`                           | No return value, no parameters           |
 | `fn greet (name: Str)`               | No return value                          |
