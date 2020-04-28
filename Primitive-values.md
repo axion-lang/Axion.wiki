@@ -2,10 +2,10 @@
 |----------------------------|----------------|
 | Int                        | `42`, `-28`    |
 | Big int                    | `987654321L`   |
-| Unsigned 8-bit int         | `321_u8`       |
+| Unsigned 8-bit int         | `321::u8`      |
 | Complex (real=0, imag=15j) | `15j`          |
 | 64 bit float               | `42.0`, `6e10` |
-| 32 bit float               | `8.22_f32`     |
+| 32 bit float               | `8.22::f32`    |
 
 | String literal          | Example                                            |
 |-------------------------|----------------------------------------------------|
@@ -27,7 +27,7 @@
 | String concatenation                  | `"Hello " + 'World'`                                             |
 | Comparison                            | `>`, `<`, `>=`, `<=`                                             |
 | Boolean operations                    | `not`, `and`, `or`                                               |
-| Reference, Structural (deep) equality | `===`, `==`                                                      |
+| Reference, Structural (deep) equality | `==`, `===`                                                      |
 | Lists                                 | `[1, 2, 3]`                                                      |
 | Arrays                                | `(1, 2, 3)`                                                      |
 | Indexers                              | `seq1[1]`, `seq2[1..5]`, `map1["key"]`                           |
