@@ -13,4 +13,4 @@
 
 
 # Introduction to language syntax
-## [Expressions](/wiki/Quick-overview)
+## [Expressions](/Quick-overview)
