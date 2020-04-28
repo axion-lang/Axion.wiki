@@ -12,6 +12,6 @@
 ### Introduction to language syntax
 
 **Expressions**
-- [Quick syntax overview](Quick-overview)
+- [Quick overview](Quick-overview)
 - [Primitive values](Primitive-values)
 - [Objects](Objects)
