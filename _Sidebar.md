@@ -1,16 +1,16 @@
-# Compiler architecture
+## Compiler architecture
 
-## Public compiler interface
+### Public compiler interface
 
-### `Units & Modules` - TODO
-### `Compiler` class
+#### `Units & Modules` - TODO
+#### `Compiler` class
 
-## Backend
+### Backend
 
-### Lexer (Tokenizer)
-### Syntax tree
-### Traversing
+#### Lexer (Tokenizer)
+#### Syntax tree
+#### Traversing
 
 
-# Introduction to language syntax
-## [Expressions](/Quick-overview)
+## Introduction to language syntax
+### [Expressions](F1uctus/Axion/wiki/Quick-overview)
