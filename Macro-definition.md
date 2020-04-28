@@ -33,10 +33,10 @@ It compares, if macro reference found in code uses `while` keyword, and not `unt
 `syntax` is a special collection-variable that maps each matched macro syntax part with 0-based index.<br>
 (e. g., if you write `do { print(x) } until y`, `syntax` will contain these elements:
 ```
-0 - 'do' keyword
-1 - block { print(x) }
-2 - 'until' keyword
-3 - condition (y)
+0 - keyword   - 'do'
+1 - block     - { print(x) }
+2 - keyword   - 'until'
+3 - condition - y
 ```
 Also, each syntax element can be accessed by it's name, if it is specified (`block`, `condition`).<br>
 As you can see below, `condition` is reassigned to a new value, `{{ not $condition }}`.<br>
