@@ -13,4 +13,4 @@
 
 
 ## Introduction to language syntax
-### [Expressions](F1uctus/Axion/wiki/Quick-overview)
+### [Expressions](Quick-overview)
