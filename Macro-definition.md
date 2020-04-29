@@ -1,4 +1,4 @@
-Macro is the preferred way of adding new syntax to language.
+### Macro is the preferred way of adding new syntax to language.
 Let's start by example:
 ```
 macro post-condition-loop ('do', scope: Scope, ('while' | 'until'), condition: Infix)
@@ -17,7 +17,7 @@ macro post-condition-loop ('do', scope: Scope, ('while' | 'until'), condition: I
 
 This is a definition for commonly known `do-while` (& `do-until`) statement.
 
-The main parts of macro are:
+### Main parts of macro
 
 - Name (`post-condition-loop`, right after `macro` keyword).<br>
 This name can be used to directly import it from some module.
@@ -55,7 +55,7 @@ So, the piece `condition = {{ not $condition }}` means — take the `condition` 
 Last part of macro is a `return` statement. Macro should always return a code quote — it will be "injected" in place of macro usage.<br>
 (Please note, that code quotes always use braces in scopes, because indentation syntax is not supported inside any brackets, you can read more in [Scopes syntax]() page.)
 
-To complete the explanation, look at the example result of macro expansion process:<br>
+### To complete the explanation, look at the example result of macro expansion process
 Original
 ```
 for i = 0, i < 10, i++
