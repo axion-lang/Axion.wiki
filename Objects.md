@@ -27,7 +27,7 @@ Inheritance:
 ```ruby
 # Here student has name, surname and age,
 # because code declared inheritance from 'Human' class.
-class Student `(course: int, specialty: string) <- Human
+class Student (course: int, specialty: string) <- Human
 ```
 
 ## Object
