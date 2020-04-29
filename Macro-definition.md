@@ -1,4 +1,15 @@
 ### Macro is the preferred way of adding new syntax to language.
+
+Some people may ask _"What's the difference between 'function' and 'macro'?"_
+
+That's the main differences:
+
+_**Macro**_ is a "syntax transformation", and it's expansion is performed at compile time.
+Macro has no specific 'invocation syntax' - when you write some custom syntax in your code, it can match to appropriate macro.
+
+_**Function**_ is a set of instructions that can be reused multiple times. It's evaluation is performed at runtime.
+Function usually has one consistent invocation syntax: `func_name(arg1, arg2, etc)`.
+
 Let's start by example:
 ```
 macro post-condition-loop ('do', scope: Scope, ('while' | 'until'), condition: Infix)
