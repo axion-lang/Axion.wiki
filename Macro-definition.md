@@ -54,7 +54,7 @@ As you can see below, `condition` is reassigned to a new value, `{{ not $conditi
 
 This double-braced expression is known as "code quote".
 
-### Code quotes & unquotes
+### Code quotes & "unquotes"
 
 "Quote" means that this piece of code is a regular object (just like `new Car()`, etc in other languages).<br>
 This is a main idea of "[code as data](https://en.wikipedia.org/wiki/Code_as_data)" concept (also known as "homoiconicity") — you can treat code piece as an object, and directly change it's properties.<br>
@@ -62,7 +62,7 @@ This is a main idea of "[code as data](https://en.wikipedia.org/wiki/Code_as_dat
 Here, we replaced the old value of `condition` with a new one — unary expression with `not` operator.<br>
 (Internally, compiler represents it as `new UnaryExpr(TokenType.OpNot, condition)`, this is better explained in [Compiler architecture]() section).
 
-`$` operator (named `CodeUnquotedExpr`) is a reverse for `{{}}` — it dereferences code object to it's value. You must use it in `code quote` expressions if you reference some object defined outside the quote.
+`$` operator (named `unquoted code`) is a reverse for `{{}}` — it dereferences code object to it's value. You must use it in `code quote` expressions if you reference some object defined outside the quote.
 
 So, the piece `condition = {{ not $condition }}` means — take the `condition` expression reference, and replace it with boolean-negative expression.
 
