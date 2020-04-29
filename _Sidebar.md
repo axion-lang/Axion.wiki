@@ -2,7 +2,7 @@
 
 **Expressions**
 - [Quick overview](Quick-overview)
-- [Primitive values](Primitive-values)
+- [Primitives](Primitives)
 - [Objects](Objects)
 - [Scopes](Scopes)
 - [Macros](Macro-definition)
