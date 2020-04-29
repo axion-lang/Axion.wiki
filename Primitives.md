@@ -28,17 +28,17 @@
 | Comparison                            | `>`, `<`, `>=`, `<=`                                             |
 | Boolean operations                    | `not`, `and`, `or`                                               |
 | Reference, Structural (deep) equality | `==`, `===`                                                      |
-| Lists                                 | `[1, 2, 3]`                                                      |
-| Arrays                                | `(1, 2, 3)`                                                      |
 | Indexers                              | `seq1[1]`, `seq2[1..5]`, `map1["key"]`                           |
 | Comments                              | <code>### Multiline ###</code>, <code># One line </code>         |
 
-# Incomplete
+## Incomplete
 
 | Collection type | Initializer syntax (type declaration is optional)                           |
 |-----------------|-----------------------------------------------------------------------------|
-| Array           | `x: int[5] = (1, 2, 3, 4, 5)`                                               |
-| Matrix          | `x: int[3, 2] = ((1, 2), (3, 4), (5, 6))`                                   |
+| Tuple           | `x: (int, int) = (1, 2)`                                                    |
+| Array           | `x: int[5] = array(1, 2, 3, 4, 5)`                                          |
+| Matrix          | `x: int[3, 2] = array((1, 2), (3, 4), (5, 6))`                              |
+| **Macro-based** |                                                                             |
 | List            | `x: List[int] = [1, 2, 3, 4, 5]`                                            |
 | Set             | `x: Set[int] = { "Text1", "Hello, world!", "Other string" }`                |
 | Map             | `x: Map[int, str] = { 1: "Text1", 2: "Hello, world!", 55: "Other string" }` |
