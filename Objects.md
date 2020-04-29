@@ -1,12 +1,10 @@
-Axion has these types of data structures:
-
 ## Class
 A usual container of data,
 compared by reference in memory,
 with known powerful possibilities.
 
+Example:
 ```boo
-# Example:
 class Human
     name: string
     surname: string
@@ -18,26 +16,23 @@ class Human
         Console.write-line(f"Hello, {name} {surname}!")
 ```
 
-And, shortened:
-
+Shorthand "dataclass" syntax:
 ```boo
 class Human (name: string, surname: string, age: date)
     fn greet
         Console.write-line(f"Hello, {name} {surname}!")
 ```
 
-### Inheritance:
-
+Inheritance:
 ```ruby
 # Here student has name, surname and age,
 # because code declared inheritance from 'Human' class.
-class Student (course: int, specialty: string) <- Human
+class Student `(course: int, specialty: string) <- Human
 ```
 
 ## Object
-Single instance of it's own definition,
-and meant as singleton class.
-It is inspired by Scala language.
+Single instance of it's own definition.
+Meant as singleton class.
 
 ```boo
 object IdFactory
@@ -53,11 +48,10 @@ A lightweight storage of data,
 cannot be inherited or polymorphed.
 
 ```scala
-case class Point (x: int, y: int)
+@case class Point (x: int, y: int)
 ```
 
-case classes are compared by value:
-
+Case classes are compared by value:
 ```boo
 point  = Point(1, 2)
 point2 = Point(1, 2)
