@@ -10,7 +10,7 @@ class Example
 			print(x)
 ```
 Commonly used to specify blocks of almost all expressions, and it's a most preferred style.<br>
-**This style does not work, if scope is enclosed in any type of brackets.**
+<u>This style does not work, if scope is enclosed in any type of brackets.<u>
 
 ### Braces
 ```
