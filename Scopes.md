@@ -1,5 +1,5 @@
 Scope is one of the most important and useful expressions in language.
-It is used as a body for classes, functions/lambdas, loops, and can appear in macros.
+It is used as a body for classes, functions/lambdas, loops, and it can appear in macros.
 
 It has 3 valid syntax descriptions (styles):
 ### Indentation
@@ -36,4 +36,4 @@ macro x ('cool-loop')
 ```
 let x = fn (x): print(x)
 ```
-This compact style is used to specify small scope with only 1 expression.
+This compact style is used to specify a small scope with only 1 expression.
