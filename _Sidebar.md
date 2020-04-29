@@ -4,6 +4,7 @@
 - [Quick overview](Quick-overview)
 - [Primitive values](Primitive-values)
 - [Objects](Objects)
+- [Scopes](Scopes)
 - [Macros](Macro-definition)
 
 
