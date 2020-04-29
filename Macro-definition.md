@@ -67,7 +67,7 @@ Here, we replaced the old value of `condition` with a new one — unary expressi
 So, the piece `condition = {{ not $condition }}` means — take the `condition` expression reference, and replace it with boolean-negative expression.
 
 Last part of macro is a `return` statement. Macro should always return a code quote — it will be "injected" in place of macro usage.<br>
-(Please note, that code quotes always use braces in scopes, because indentation syntax is not supported inside any brackets, you can read more in [Scopes syntax]() page.)
+(Please note, that code quotes always use braces in scopes, because indentation syntax is not supported inside any brackets, you can read more in [Scopes syntax](Scopes) page.)
 
 ### To complete the explanation, look at the example result of macro expansion process
 Original
