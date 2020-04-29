@@ -52,7 +52,10 @@ It compares, if macro reference found in code uses `while` keyword, and not `unt
 Also, each syntax element can be accessed by it's name, if it is specified (`block`, `condition`).<br>
 As you can see below, `condition` is reassigned to a new value, `{{ not $condition }}`.<br>
 
-This double-braced expression is known as "code quote".<br>
+This double-braced expression is known as "code quote".
+
+### Code quotes & unquotes
+
 "Quote" means that this piece of code is a regular object (just like `new Car()`, etc in other languages).<br>
 This is a main idea of "[code as data](https://en.wikipedia.org/wiki/Code_as_data)" concept (also known as "homoiconicity") — you can treat code piece as an object, and directly change it's properties.<br>
 
