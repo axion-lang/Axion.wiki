@@ -34,6 +34,6 @@ macro x ('cool-loop')
 
 ### One-line
 ```
-let p = fn (x): print(x)
+let p = fn (x) print(x)
 ```
 This compact style is used to specify a small scope with only 1 expression.
