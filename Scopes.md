@@ -15,8 +15,8 @@ Commonly used to specify blocks of almost all expressions, and it's a most prefe
 ### Braces
 ```
 print-cube = collection.map(fn (x) {
-	r = x * x * x;
-	print(r);
+	r = x * x * x
+	print(r)
 	return r
 })
 ```
