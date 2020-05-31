@@ -17,11 +17,11 @@ This Axion code:
 ```
 Console.write-line('Hello')
 ```
-Will be tokenized to:
+1. Will be tokenized to:
 ```
 Console.write_line('Hello')
 ```
-And then, name will be converted to this C# code:
+2. And then, name will be converted to this C# code:
 ```csharp
 Console.WriteLine("Hello!");
 ```
