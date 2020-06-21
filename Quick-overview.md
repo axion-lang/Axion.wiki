@@ -45,7 +45,7 @@ for i = 0; i <= 10; i++
 
 ## 'match' construction
 
-#### Simple comparison:
+**Simple comparison:**
 ```
 digitAsWord = x match
     1: "one"
@@ -57,10 +57,13 @@ digitAsWord = x match
 ```
 
 
-#### Pattern-matching:
+**Pattern-matching:**
 ```
 alert = notification match
     Email(email, title, _):     f"Email from {email} with title: {title}"
     SMS(number, message):       f"SMS from {number}! Message: {message}"
     VoiceRecording(name, link): f"Voice Recording from {name}! Click to hear it: {link}"
 ```
+
+**Visual explanation for syntax nodes:**
+[[https://github.com/F1uctus/Axion/blob/csharp/Other/Graphics/nodes-diagram.png|alt=octocat]]
