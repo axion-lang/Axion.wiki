@@ -65,5 +65,5 @@ alert = notification match
     VoiceRecording(name, link): f"Voice Recording from {name}! Click to hear it: {link}"
 ```
 
-**Visual explanation for syntax nodes:**
+## Visual explanation for syntax nodes
 [[https://github.com/F1uctus/Axion/blob/csharp/Other/Graphics/nodes-diagram.png|alt=nodes diagram]]
