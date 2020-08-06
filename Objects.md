@@ -10,7 +10,7 @@ class Human
     surname: string
     age: date
 
-    fn init (self.name, self.surname, self.age) { }
+    fn init (self.name, self.surname, self.age)
 
     fn greet
         Console.write-line(f"Hello, {name} {surname}!")
@@ -38,7 +38,7 @@ Meant as singleton class.
 object IdFactory
     @private counter = 0
 
-    fn create -> int
+    fn create => int
         counter += 1
         return counter
 ```
