@@ -66,4 +66,4 @@ alert = notification match
 ```
 
 ## Visual explanation for syntax nodes
-[[https://github.com/F1uctus/Axion/blob/csharp/Other/Graphics/nodes-diagram.png|alt=nodes diagram]]
+[[https://github.com/F1uctus/Axion/blob/csharp/misc/assets/nodes-diagram.png|alt=nodes diagram]]
