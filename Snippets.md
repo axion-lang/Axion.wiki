@@ -84,7 +84,7 @@ while level-width < h
         r = 0
         while r < level-width
             if rnd.next(5) == 0 and not last-was-decor
-                Console.foreground-color = ConsoleColor.cyan;
+                Console.foreground-color = ConsoleColor.cyan
                 Console.write(decorations[rnd.next(decorations.length)])
                 last-was-decor = true
             else
@@ -100,7 +100,7 @@ while level-width < h
         r = 0
         while r < level-width
             if rnd.next(5) == 0 and not last-was-decor
-                Console.foreground-color = ConsoleColor.cyan;
+                Console.foreground-color = ConsoleColor.cyan
                 Console.write(decorations[rnd.next(decorations.length)])
                 last-was-decor = true
             else
