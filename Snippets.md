@@ -88,12 +88,12 @@ while level-width < h
                 Console.write(decorations[rnd.next(decorations.length)])
                 last-was-decor = true
             else
-                Console.foreground-color = ConsoleColor.dark-green;
+                Console.foreground-color = ConsoleColor.dark-green
                 Console.write('/')
                 last-was-decor = false
             r++
 
-        Console.foreground-color = ConsoleColor.dark-green;
+        Console.foreground-color = ConsoleColor.dark-green
         # Thin stem
         Console.write('|')
         # Right side \\\\\
@@ -104,7 +104,7 @@ while level-width < h
                 Console.write(decorations[rnd.next(decorations.length)])
                 last-was-decor = true
             else
-                Console.foreground-color = ConsoleColor.dark-green;
+                Console.foreground-color = ConsoleColor.dark-green
                 Console.write('\\')
                 last-was-decor = false
             r++
@@ -115,7 +115,7 @@ while level-width < h
     level-width++
     tree-spaces--
 
-Console.foreground-color = ConsoleColor.dark-yellow;
+Console.foreground-color = ConsoleColor.dark-yellow
 
 # Stem below the tree
 stem-width: int = h / 3
