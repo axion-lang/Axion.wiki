@@ -1,8 +1,16 @@
+## Comments
+
+```
+# Single-line comment
+
+```
+
+
 ## Variables
 | Example                                 | Description                                                    |
 |-----------------------------------------|----------------------------------------------------------------|
 | `let x = Something()`, `let x: Int`     | Immutable value declaration                                    |
-| `let x = 42`, `let x = 'Hello!'`        | Constant value decalration (case of primitive type assignment) |
+| `let x = 42`, `let x = 'Hello!'`        | Constant value declaration (case of primitive type assignment) |
 | `x = 42`, `x: Int`, `x: Int = 42`       | Variable declaration                                           |
 
 ## Functions
